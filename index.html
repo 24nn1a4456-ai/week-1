@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manju Sravya | Portfolio</title>
+  
+  <!-- CSS Stylesheets (organized as requested) -->
+  <link rel="stylesheet" href="./css/variables.css" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="container navbar">
+      <div class="logo"></div>
+      
+      <button class="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        &#9776;
+      </button>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero bg-gray">
+      <div class="container">
+        <div class="hero-content">
+          <h1>Hi, I'm Manju Sravya</h1>
+          <p>A motivated Data Science student with hands-on experience in Python, Machine Learning, and data analysis. Skilled in building predictive models, performing EDA, and deriving insights.</p>
+          <a href="#projects" class="btn">View My Work</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About Me</h2>
+        <div class="about-grid">
+          <div>
+            <!-- Using Google Drive thumbnail embed link -->
+            <img src="https://drive.google.com/thumbnail?id=1N4czIQNQWaKSva4ozgndolvqN_okxrIJ&sz=w800" alt="Manju Sravya" style="border-radius: 8px; width: 100%; max-width: 400px; object-fit: cover;" />
+          </div>
+          <div>
+            <p>I am a motivated Data Science student pursuing my Bachelor of Technology at Vignan's Nirula Institute of Technology for Science and Women.</p>
+            <p>I have hands-on experience as a Student Intern at Elevayte, where I applied Machine Learning techniques, performed Exploratory Data Analysis (EDA) on healthcare datasets, and built predictive models. I am deeply interested in applying analytical and problem-solving skills in real-world projects.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section bg-gray">
+      <div class="container">
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Programming</h3>
+            <p>Python, SQL, Java</p>
+          </div>
+          <div class="skill-card">
+            <h3>Data Science</h3>
+            <p>Data Analysis, ML, EDA</p>
+          </div>
+          <div class="skill-card">
+            <h3>Libraries</h3>
+            <p>Numpy, Matplotlib, Pandas, scikit-learn</p>
+          </div>
+          <div class="skill-card">
+            <h3>Frameworks</h3>
+            <p>Streamlit, Django</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>My Projects</h2>
+        <div class="projects-grid">
+          
+          <article class="project-card">
+            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Smart Digital Canteen" />
+            <div class="project-content">
+              <h3>Smart Digital Canteen</h3>
+              <p>A smart canteen management system to streamline digital orders and automate traditional processes.</p>
+            </div>
+          </article>
+          
+          <article class="project-card">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Healthcare Analysis" />
+            <div class="project-content">
+              <h3>Analysis on Healthcare</h3>
+              <p>An exploratory data analysis project on healthcare datasets using Matplotlib and Streamlit to identify trends and patterns.</p>
+            </div>
+          </article>
+          
+          <article class="project-card">
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Deepfake Detection" />
+            <div class="project-content">
+              <h3>Multi-Modal Deepfake Detection</h3>
+              <p>A robust deepfake detection system employing multi-modal machine learning algorithms.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-gray">
+      <div class="container">
+        <h2 style="text-align: center;">Get in Touch</h2>
+        <div style="text-align: center; margin-bottom: 2rem;">
+          <p><strong>Email:</strong> <a href="mailto:manjuboyeella333@gmail.com">manjuboyeella333@gmail.com</a></p>
+          <p><strong>Phone:</strong> +91 8074207226</p>
+          <p><strong>Location:</strong> Guntur, India</p>
+        </div>
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required aria-required="true" />
+          </div>
+          
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required aria-required="true" />
+          </div>
+          
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+          </div>
+          
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Manju Sravya. All rights reserved.</p>
+      <div class="social-links">
+        <a href="https://linkedin.com/in/manju-sravya-boyeella-93b07a373" class="social-link" aria-label="LinkedIn" target="_blank">LinkedIn</a> | 
+        <a href="mailto:manjuboyeella333@gmail.com" class="social-link" aria-label="Email">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript for Navigation and Form Validation -->
+  <script src="./js/navigation.js"></script>
+</body>
+</html>
+
